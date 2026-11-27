@@ -27,7 +27,7 @@ I am a linguist interested in understanding the relation between linguistic expe
 1. How are adults apply these rules in production and comprehension?
 1. But a more basic question: what exactly are these grammatical rules - how do we define them? And what are the facts like for production and comprehension?
 
-On a day-to-day basis, I develop more precise descriptions of linguistic knowledge and behaviour (Question 3), often taking a cross-linguistic perspective and using formal experiments. Addressing this question sets the stage for addressing Questions 1 and 2, which I tackle with a combination of corpus analyses, computational models, and experiments.
+On a day-to-day basis, I develop more precise descriptions of linguistic knowledge and behaviour (Question 3), often using formal experiments. Addressing this question sets the stage for addressing Questions 1 and 2, which I tackle with a combination of corpus analyses, computational models, and experiments.
 
 My work typically takes a cross-linguistic perspective, often drawing from typologically distinct languages like English and Chinese (Mandarin, and occasionally varieties like Hokkien, Teochew, Cantonese). In more recent work I have also taken a closer look at Singapore English and issues related to language contact.
 
